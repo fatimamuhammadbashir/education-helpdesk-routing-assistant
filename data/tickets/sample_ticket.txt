@@ -1,0 +1,9 @@
+Ticket ID: TKT-3001
+Subject: School bus route question
+Requester: Amina Yusuf
+Role: parent
+School: Cedar Grove Elementary
+Urgency: normal
+Channel: email
+---
+Our school bus route changed this week and the bus stop is now farther from our home. Please confirm the new pickup time.

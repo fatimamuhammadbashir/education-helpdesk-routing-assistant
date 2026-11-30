@@ -1,0 +1,167 @@
+[
+  {
+    "ticket_id": "TKT-1001",
+    "subject": "School Chromebook will not connect to Wi-Fi",
+    "body": "My daughter's school Chromebook will not connect to the school Wi-Fi since this morning. She needs it for Google Classroom. We already tried restarting it and checking the password.",
+    "requester_name": "Amina Yusuf",
+    "requester_role": "parent",
+    "school": "Cedar Grove Elementary",
+    "urgency": "high",
+    "channel": "email",
+    "submitted_at": "2026-11-20T08:15:00Z"
+  },
+  {
+    "ticket_id": "TKT-1002",
+    "subject": "Need help enrolling my son as a new student",
+    "body": "We moved to the area last week and need to enroll my son for the new school year. I have proof of residency and his birth certificate, but I am not sure which registration forms to complete.",
+    "requester_name": "Daniel Okafor",
+    "requester_role": "parent",
+    "school": "Northside Middle School",
+    "urgency": "normal",
+    "channel": "portal",
+    "submitted_at": "2026-11-20T09:00:00Z"
+  },
+  {
+    "ticket_id": "TKT-1003",
+    "subject": "Absence note for yesterday",
+    "body": "My child was absent yesterday because of a fever. I need to submit an absence note and confirm that the attendance record was updated.",
+    "requester_name": "Leila Haddad",
+    "requester_role": "parent",
+    "school": "Cedar Grove Elementary",
+    "urgency": "normal",
+    "channel": "email",
+    "submitted_at": "2026-11-20T09:30:00Z"
+  },
+  {
+    "ticket_id": "TKT-1004",
+    "subject": "Request an IEP meeting about speech therapy",
+    "body": "Our daughter has an IEP and receives speech therapy at school. We would like to request an IEP meeting to review her learning accommodation and behavior intervention plan.",
+    "requester_name": "Grace Mensah",
+    "requester_role": "parent",
+    "school": "Northside Middle School",
+    "urgency": "normal",
+    "channel": "email",
+    "submitted_at": "2026-11-20T10:00:00Z"
+  },
+  {
+    "ticket_id": "TKT-1005",
+    "subject": "Bus route and stop changed without notice",
+    "body": "Our school bus route changed this week and the bus stop is now three blocks away. The bus driver said the pickup time is also different. Please confirm the new schedule.",
+    "requester_name": "Samir Patel",
+    "requester_role": "parent",
+    "school": "Cedar Grove Elementary",
+    "urgency": "normal",
+    "channel": "phone",
+    "submitted_at": "2026-11-20T10:30:00Z"
+  },
+  {
+    "ticket_id": "TKT-1006",
+    "subject": "Leaking roof in classroom 12",
+    "body": "There is a water leak from the ceiling in classroom 12. The leaking roof is above the reading corner and the floor is getting wet. Please send maintenance before students arrive.",
+    "requester_name": "Mr. Chen",
+    "requester_role": "teacher",
+    "school": "Cedar Grove Elementary",
+    "urgency": "high",
+    "channel": "portal",
+    "submitted_at": "2026-11-20T11:00:00Z"
+  },
+  {
+    "ticket_id": "TKT-1007",
+    "subject": "Student feeling anxious about school",
+    "body": "My son has been feeling anxious every morning and says he is being bullied by a peer. He would like to speak with the school counselor about the peer conflict.",
+    "requester_name": "Fatima Noor",
+    "requester_role": "parent",
+    "school": "Northside Middle School",
+    "urgency": "high",
+    "channel": "phone",
+    "submitted_at": "2026-11-20T11:30:00Z"
+  },
+  {
+    "ticket_id": "TKT-1008",
+    "subject": "Refund request for school fees",
+    "body": "I paid the school fees twice by mistake and need a refund request. Please check the payment record and tell me when the refund will be processed.",
+    "requester_name": "Mariam Diallo",
+    "requester_role": "parent",
+    "school": "Northside Middle School",
+    "urgency": "normal",
+    "channel": "portal",
+    "submitted_at": "2026-11-20T12:00:00Z"
+  },
+  {
+    "ticket_id": "TKT-1009",
+    "subject": "Medication at school for asthma",
+    "body": "My daughter needs to use her asthma inhaler during the school day. The school nurse asked for an updated medical form and a health plan.",
+    "requester_name": "Elena Rossi",
+    "requester_role": "parent",
+    "school": "Cedar Grove Elementary",
+    "urgency": "high",
+    "channel": "email",
+    "submitted_at": "2026-11-20T12:30:00Z"
+  },
+  {
+    "ticket_id": "TKT-1010",
+    "subject": "Unsafe behavior near the playground",
+    "body": "A group of older students is showing unsafe behavior near the playground equipment after school. I am worried about a fight and want to report this safety concern to security.",
+    "requester_name": "James Carter",
+    "requester_role": "staff",
+    "school": "Cedar Grove Elementary",
+    "urgency": "high",
+    "channel": "phone",
+    "submitted_at": "2026-11-20T13:00:00Z"
+  },
+  {
+    "ticket_id": "TKT-1011",
+    "subject": "Free lunch application for my child",
+    "body": "I need help with the free lunch application and want to check my child's meal account. The cafeteria menu also lists an allergen that I need to discuss.",
+    "requester_name": "Nadia Rahman",
+    "requester_role": "parent",
+    "school": "Northside Middle School",
+    "urgency": "normal",
+    "channel": "portal",
+    "submitted_at": "2026-11-20T13:30:00Z"
+  },
+  {
+    "ticket_id": "TKT-1012",
+    "subject": "After school club permission slip",
+    "body": "My daughter wants to join the after school club and needs a permission slip for the school event. The sports team also has a volunteer opportunity this month.",
+    "requester_name": "Tunde Adeyemi",
+    "requester_role": "parent",
+    "school": "Cedar Grove Elementary",
+    "urgency": "low",
+    "channel": "email",
+    "submitted_at": "2026-11-20T14:00:00Z"
+  },
+  {
+    "ticket_id": "TKT-1013",
+    "subject": "Reading support and homework help",
+    "body": "My son is struggling in reading and needs reading support. He would like math tutoring and homework help before the exam.",
+    "requester_name": "Sofia Alvarez",
+    "requester_role": "parent",
+    "school": "Northside Middle School",
+    "urgency": "normal",
+    "channel": "portal",
+    "submitted_at": "2026-11-20T14:30:00Z"
+  },
+  {
+    "ticket_id": "TKT-1014",
+    "subject": "Classroom projector will not turn on",
+    "body": "The classroom projector will not turn on and the smartboard is also not working. The class needs it for a lesson this afternoon.",
+    "requester_name": "Ms. Johnson",
+    "requester_role": "teacher",
+    "school": "Cedar Grove Elementary",
+    "urgency": "high",
+    "channel": "phone",
+    "submitted_at": "2026-11-20T15:00:00Z"
+  },
+  {
+    "ticket_id": "TKT-1015",
+    "subject": "Fight in the cafeteria",
+    "body": "There is a fight in the cafeteria right now. Staff need help and students are crowded around. Please send security immediately.",
+    "requester_name": "Duty Aide",
+    "requester_role": "staff",
+    "school": "Northside Middle School",
+    "urgency": "urgent",
+    "channel": "phone",
+    "submitted_at": "2026-11-20T15:15:00Z"
+  }
+]

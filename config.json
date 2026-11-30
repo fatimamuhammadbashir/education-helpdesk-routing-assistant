@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "input": {
+    "allowed_extensions": [
+      ".json",
+      ".txt",
+      ".md"
+    ],
+    "min_body_characters": 10,
+    "max_body_characters": 5000,
+    "max_subject_characters": 160,
+    "max_file_characters": 200000,
+    "max_tickets_per_file": 100,
+    "max_requester_characters": 120,
+    "max_school_characters": 120
+  },
+  "classification": {
+    "phrase_weight": 4,
+    "keyword_weight": 2,
+    "negative_weight": -3,
+    "evidence_scale": 6.0,
+    "separation_weight": 0.7,
+    "evidence_weight": 0.3,
+    "auto_route_threshold": 0.82,
+    "review_threshold": 0.6,
+    "minimum_margin": 0.25,
+    "max_followups": 3
+  },
+  "routing": {
+    "review_department": "Helpdesk Review Queue"
+  },
+  "storage": {
+    "tickets_dir": "var/tickets",
+    "event_log": "var/logs/events.jsonl"
+  }
+}

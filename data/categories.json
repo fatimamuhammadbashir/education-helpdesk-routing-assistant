@@ -1,0 +1,594 @@
+{
+  "version": "1.0",
+  "fallback": {
+    "department": "Helpdesk Triage",
+    "prompt": "Use the fallback when no category reaches the review threshold. Ask clarifying questions before assigning a department.",
+    "questions": [
+      "What is the main issue or request?",
+      "Is this urgent or a safety concern?",
+      "Who is affected: a student, family member, staff member, or school facility?",
+      "Which school or office is involved?"
+    ]
+  },
+  "categories": [
+    {
+      "id": "enrollment",
+      "name": "Enrollment and Registration",
+      "department": "Registrar's Office",
+      "prompt": "Route requests about enrolling a student, registration, transfers, transcripts, student records, proof of residency, or registration deadlines.",
+      "phrases": [
+        "enroll my child",
+        "enroll my son",
+        "enroll my daughter",
+        "new student registration",
+        "register my child",
+        "school transfer",
+        "transfer to another school",
+        "official transcript",
+        "student records",
+        "update student record",
+        "change of address",
+        "proof of enrollment",
+        "proof of residency",
+        "registration deadline",
+        "student id card",
+        "birth certificate"
+      ],
+      "keywords": [
+        "enrollment",
+        "enroll",
+        "registration",
+        "register",
+        "transcript",
+        "transcripts",
+        "records",
+        "admissions",
+        "admission",
+        "waitlist",
+        "guardian",
+        "residency",
+        "registrar",
+        "student id",
+        "birth certificate"
+      ],
+      "negative_phrases": [
+        "bus transfer"
+      ],
+      "follow_up_questions": [
+        "Is this about a new enrollment, a transfer, or an existing student record?",
+        "Which school year and grade level does this request concern?"
+      ]
+    },
+    {
+      "id": "attendance",
+      "name": "Attendance and Absences",
+      "department": "Attendance Office",
+      "prompt": "Route requests about absences, tardies, attendance letters, absence notes, early dismissal, or attendance records.",
+      "phrases": [
+        "absence note",
+        "excused absence",
+        "unexcused absence",
+        "attendance letter",
+        "attendance record",
+        "late arrival",
+        "tardy slip",
+        "early dismissal",
+        "pick up early",
+        "pick up my child early",
+        "sign out early",
+        "school absence"
+      ],
+      "keywords": [
+        "attendance",
+        "absent",
+        "absence",
+        "tardy",
+        "truancy",
+        "excused",
+        "unexcused",
+        "dismissal",
+        "sign out"
+      ],
+      "negative_phrases": [
+        "late bus",
+        "bus is late",
+        "late payment",
+        "late enrollment"
+      ],
+      "follow_up_questions": [
+        "What date or dates does the absence or attendance issue concern?",
+        "Has an absence note already been submitted?"
+      ]
+    },
+    {
+      "id": "academic",
+      "name": "Academic Support and Tutoring",
+      "department": "Academic Support Center",
+      "prompt": "Route requests about tutoring, homework help, reading or math support, study skills, credit recovery, summer school, or grade improvement.",
+      "phrases": [
+        "struggling in math",
+        "struggling in reading",
+        "reading support",
+        "math tutoring",
+        "homework help",
+        "extra help",
+        "academic support",
+        "study skills",
+        "credit recovery",
+        "summer school",
+        "grade improvement",
+        "test preparation",
+        "reading intervention"
+      ],
+      "keywords": [
+        "tutoring",
+        "tutor",
+        "homework",
+        "academic",
+        "grades",
+        "math",
+        "reading",
+        "writing",
+        "science",
+        "study",
+        "exam",
+        "assessment",
+        "curriculum",
+        "credit",
+        "remediation",
+        "literacy",
+        "numeracy"
+      ],
+      "negative_phrases": [],
+      "follow_up_questions": [
+        "Which subject and grade level need support?",
+        "Is this a request for ongoing tutoring or a one-time question?"
+      ]
+    },
+    {
+      "id": "counseling",
+      "name": "Counseling and Student Wellbeing",
+      "department": "School Counseling Office",
+      "prompt": "Route requests about counseling, anxiety, depression, bullying, peer conflict, grief, family crisis, or social and emotional support.",
+      "phrases": [
+        "school counselor",
+        "mental health",
+        "feeling anxious",
+        "feeling depressed",
+        "social emotional",
+        "peer conflict",
+        "family crisis",
+        "grief support",
+        "self harm",
+        "suicidal thoughts",
+        "bullying concern"
+      ],
+      "keywords": [
+        "counseling",
+        "counselor",
+        "anxiety",
+        "anxious",
+        "depression",
+        "depressed",
+        "wellbeing",
+        "emotional",
+        "bullying",
+        "bullied",
+        "grief",
+        "stress",
+        "therapy",
+        "suicide",
+        "self harm",
+        "crisis",
+        "conflict",
+        "friend"
+      ],
+      "negative_phrases": [],
+      "follow_up_questions": [
+        "Is the student currently safe, or is this an immediate safety concern?",
+        "Would the student or family prefer a call, an email, or a meeting with a counselor?"
+      ]
+    },
+    {
+      "id": "special_education",
+      "name": "Special Education and Accessibility",
+      "department": "Special Education Department",
+      "prompt": "Route requests about IEPs, 504 plans, accommodations, disability support, speech or occupational therapy, accessibility, or behavior intervention plans.",
+      "phrases": [
+        "individualized education program",
+        "iep meeting",
+        "iep plan",
+        "504 plan",
+        "special education",
+        "learning accommodation",
+        "speech therapy",
+        "occupational therapy",
+        "behavior intervention plan",
+        "accessibility support",
+        "learning disability",
+        "special needs"
+      ],
+      "keywords": [
+        "iep",
+        "504",
+        "accommodation",
+        "accommodations",
+        "disability",
+        "disabilities",
+        "accessibility",
+        "speech",
+        "occupational therapy",
+        "behavior plan",
+        "learning support",
+        "inclusion",
+        "paraeducator",
+        "resource room"
+      ],
+      "negative_phrases": [],
+      "follow_up_questions": [
+        "Is this about an existing IEP or 504 plan, or a new evaluation request?",
+        "Which accommodation or service is not working as expected?"
+      ]
+    },
+    {
+      "id": "technology",
+      "name": "Technology and Devices",
+      "department": "IT Helpdesk",
+      "prompt": "Route requests about laptops, Chromebooks, Wi-Fi, passwords, logins, student portals, classroom projectors, printers, or software access.",
+      "phrases": [
+        "school chromebook",
+        "chromebook will not",
+        "laptop will not",
+        "cannot connect to wifi",
+        "cannot connect to wi fi",
+        "password reset",
+        "login problem",
+        "student portal",
+        "google classroom",
+        "device charger",
+        "screen is cracked",
+        "broken laptop",
+        "classroom projector",
+        "projector will not",
+        "smartboard",
+        "wifi is down",
+        "internet is down",
+        "email account"
+      ],
+      "keywords": [
+        "laptop",
+        "chromebook",
+        "computer",
+        "device",
+        "wifi",
+        "wi fi",
+        "internet",
+        "password",
+        "login",
+        "log in",
+        "account",
+        "portal",
+        "software",
+        "app",
+        "projector",
+        "printer",
+        "charger",
+        "technology",
+        "email",
+        "network",
+        "screen",
+        "keyboard",
+        "smartboard",
+        "tablet"
+      ],
+      "negative_phrases": [
+        "broken window",
+        "broken door",
+        "broken desk",
+        "broken chair"
+      ],
+      "follow_up_questions": [
+        "What device, application, or account is affected?",
+        "What happens when you try to use it, and is there an error message?"
+      ]
+    },
+    {
+      "id": "facilities",
+      "name": "Facilities and Maintenance",
+      "department": "Facilities Department",
+      "prompt": "Route requests about repairs, leaks, heating or cooling, lighting, restrooms, playgrounds, furniture, cleaning, pests, or building maintenance.",
+      "phrases": [
+        "broken door",
+        "broken window",
+        "leaking roof",
+        "roof leak",
+        "air conditioning",
+        "heating system",
+        "light bulb",
+        "restroom repair",
+        "classroom repair",
+        "water leak",
+        "playground equipment",
+        "trash pickup",
+        "broken desk",
+        "broken chair",
+        "pest control"
+      ],
+      "keywords": [
+        "facilities",
+        "maintenance",
+        "repair",
+        "leak",
+        "roof",
+        "hvac",
+        "heating",
+        "cooling",
+        "restroom",
+        "bathroom",
+        "playground",
+        "furniture",
+        "desk",
+        "chair",
+        "light",
+        "plumbing",
+        "cleaning",
+        "pest",
+        "mold",
+        "janitor",
+        "custodial",
+        "air conditioning",
+        "broken"
+      ],
+      "negative_phrases": [
+        "broken laptop",
+        "broken chromebook",
+        "broken computer"
+      ],
+      "follow_up_questions": [
+        "Which building and room or area is affected?",
+        "Is the problem creating an immediate safety or health risk?"
+      ]
+    },
+    {
+      "id": "transportation",
+      "name": "Transportation and Buses",
+      "department": "Transportation Office",
+      "prompt": "Route requests about school buses, routes, stops, pickup or drop-off times, bus drivers, bus passes, or transportation service.",
+      "phrases": [
+        "school bus",
+        "bus route",
+        "bus stop",
+        "pickup time",
+        "pick up time",
+        "drop off time",
+        "dropoff time",
+        "bus driver",
+        "late bus",
+        "bus pass",
+        "transportation request",
+        "van service",
+        "shuttle service"
+      ],
+      "keywords": [
+        "bus",
+        "transportation",
+        "route",
+        "stop",
+        "pickup",
+        "dropoff",
+        "driver",
+        "van",
+        "shuttle",
+        "commute"
+      ],
+      "negative_phrases": [],
+      "follow_up_questions": [
+        "Which bus route and school are involved?",
+        "Is this about a schedule change, a safety concern, or a missing service?"
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health and Medical",
+      "department": "School Health Office",
+      "prompt": "Route requests about the school nurse, medication, allergies, asthma, illness, injury, immunizations, or health plans.",
+      "phrases": [
+        "school nurse",
+        "medication at school",
+        "food allergy",
+        "asthma inhaler",
+        "sick at school",
+        "medical form",
+        "health plan",
+        "seizure plan",
+        "diabetes management",
+        "immunization record",
+        "hearing screening",
+        "vision screening"
+      ],
+      "keywords": [
+        "nurse",
+        "health",
+        "medical",
+        "medication",
+        "medicine",
+        "allergy",
+        "asthma",
+        "injury",
+        "sick",
+        "illness",
+        "fever",
+        "diabetes",
+        "seizure",
+        "immunization",
+        "vaccination",
+        "clinic",
+        "hearing",
+        "vision",
+        "health office"
+      ],
+      "negative_phrases": [],
+      "follow_up_questions": [
+        "What medical need or health concern should the school know about?",
+        "Is there a medication, form, or care plan that needs to be updated?"
+      ]
+    },
+    {
+      "id": "safety",
+      "name": "Safety and Security",
+      "department": "School Safety Team",
+      "prompt": "Route requests about threats, weapons, fights, harassment, unsafe conditions, intruders, vandalism, or emergency security concerns.",
+      "phrases": [
+        "threat to",
+        "weapon at school",
+        "fight in",
+        "physical fight",
+        "unsafe behavior",
+        "safety concern",
+        "security camera",
+        "lockdown drill",
+        "harassment report",
+        "assault",
+        "stranger on campus",
+        "vandalism",
+        "report this safety concern"
+      ],
+      "keywords": [
+        "safety",
+        "security",
+        "threat",
+        "weapon",
+        "fight",
+        "violence",
+        "emergency",
+        "lockdown",
+        "harassment",
+        "assault",
+        "danger",
+        "unsafe",
+        "intruder",
+        "vandalism"
+      ],
+      "negative_phrases": [],
+      "follow_up_questions": [
+        "Is anyone in immediate danger right now?",
+        "Where and when did the safety concern happen?"
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "Fees and Payments",
+      "department": "Business Office",
+      "prompt": "Route requests about school fees, payments, invoices, refunds, payment plans, fee waivers, financial assistance, or donation receipts.",
+      "phrases": [
+        "school fees",
+        "field trip payment",
+        "payment plan",
+        "fee waiver",
+        "lunch balance",
+        "refund request",
+        "invoice question",
+        "financial assistance",
+        "scholarship application",
+        "donation receipt"
+      ],
+      "keywords": [
+        "fee",
+        "fees",
+        "payment",
+        "invoice",
+        "refund",
+        "billing",
+        "cost",
+        "tuition",
+        "balance",
+        "receipt",
+        "waiver",
+        "financial",
+        "scholarship",
+        "donation"
+      ],
+      "negative_phrases": [],
+      "follow_up_questions": [
+        "Which fee, invoice, or payment is this about?",
+        "Do you have an invoice or receipt number?"
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food and Nutrition",
+      "department": "Nutrition Services",
+      "prompt": "Route requests about school lunch, breakfast, meal accounts, cafeteria menus, dietary restrictions, or free meal applications.",
+      "phrases": [
+        "school lunch",
+        "free lunch",
+        "meal account",
+        "cafeteria menu",
+        "breakfast program",
+        "dietary restriction",
+        "lunch application",
+        "meal payment"
+      ],
+      "keywords": [
+        "lunch",
+        "breakfast",
+        "meal",
+        "cafeteria",
+        "food",
+        "menu",
+        "nutrition",
+        "allergen",
+        "milk"
+      ],
+      "negative_phrases": [
+        "lunch balance"
+      ],
+      "follow_up_questions": [
+        "Is this about a meal account, a menu, or a dietary restriction?",
+        "Which school cafeteria or meal program is involved?"
+      ]
+    },
+    {
+      "id": "activities",
+      "name": "Activities and Events",
+      "department": "Student Activities Office",
+      "prompt": "Route requests about field trips, after-school clubs, sports teams, permission slips, school events, assemblies, volunteers, or fundraisers.",
+      "phrases": [
+        "field trip",
+        "after school club",
+        "school event",
+        "permission slip",
+        "sports team",
+        "extracurricular activity",
+        "volunteer opportunity",
+        "school fundraiser",
+        "school assembly",
+        "talent show"
+      ],
+      "keywords": [
+        "club",
+        "event",
+        "activity",
+        "trip",
+        "permission",
+        "sport",
+        "extracurricular",
+        "volunteer",
+        "fundraiser",
+        "assembly",
+        "dance",
+        "concert",
+        "competition",
+        "rehearsal"
+      ],
+      "negative_phrases": [
+        "field trip payment",
+        "school fees"
+      ],
+      "follow_up_questions": [
+        "Which activity, event, or team is involved?",
+        "What date and school is the activity for?"
+      ]
+    }
+  ]
+}

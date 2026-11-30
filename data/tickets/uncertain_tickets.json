@@ -1,0 +1,46 @@
+[
+  {
+    "ticket_id": "TKT-2001",
+    "subject": "Student needs help with reading and has an IEP",
+    "body": "My child needs help with reading and has an IEP. I am not sure which office should help.",
+    "requester_name": "Hana Ibrahim",
+    "requester_role": "parent",
+    "school": "Cedar Grove Elementary",
+    "urgency": "normal",
+    "channel": "email",
+    "submitted_at": "2026-11-21T09:00:00Z"
+  },
+  {
+    "ticket_id": "TKT-2002",
+    "subject": "General question about the school",
+    "body": "I have a general question about the school and do not know which office to contact. Please point me to the right person.",
+    "requester_name": "Anonymous",
+    "requester_role": "other",
+    "school": "",
+    "urgency": "normal",
+    "channel": "portal",
+    "submitted_at": "2026-11-21T09:30:00Z"
+  },
+  {
+    "ticket_id": "TKT-2003",
+    "subject": "Change of address and attendance letter",
+    "body": "I need to submit a change of address for my child and also fix an attendance letter from last week. Which office should I contact?",
+    "requester_name": "Ruth Kimani",
+    "requester_role": "parent",
+    "school": "Northside Middle School",
+    "urgency": "normal",
+    "channel": "email",
+    "submitted_at": "2026-11-21T10:00:00Z"
+  },
+  {
+    "ticket_id": "TKT-2004",
+    "subject": "Cafeteria menu and bus route question",
+    "body": "I have a question about the cafeteria menu and the bus route for next week. I am not sure which office can answer both.",
+    "requester_name": "Omar Farouk",
+    "requester_role": "parent",
+    "school": "Cedar Grove Elementary",
+    "urgency": "low",
+    "channel": "phone",
+    "submitted_at": "2026-11-21T10:30:00Z"
+  }
+]
