@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Triage Desk">
+  <rect width="64" height="64" rx="15" fill="#1d3a32" />
+  <path d="M17 21h30v8H17z" fill="#e6b988" opacity=".55" />
+  <path d="M17 35h18v8H17z" fill="#f8f3e8" />
+  <path d="M39 35h8v8h-8z" fill="#a95734" />
+  <path d="M29 17l4 4-4 4" fill="none" stroke="#e6b988" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

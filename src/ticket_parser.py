@@ -80,6 +80,22 @@ HEADER_ALIASES = {
 }
 
 
+def parse_ticket_payload(
+    raw: dict,
+    config: dict,
+    source_name: str = "api.json",
+) -> dict:
+    """Parse a single in-memory ticket using the same validation as files.
+
+    The browser API accepts JSON from a request body instead of a file. This
+    wrapper keeps that path on the existing parser rather than duplicating
+    field validation in the web layer.
+    """
+    if not isinstance(raw, dict):
+        raise ParseError("Ticket must be a JSON object.", field="ticket")
+    return _build_ticket(raw, config, source_name)
+
+
 def load_ticket_file(path: str | Path, config: dict) -> list[dict]:
     """Load one or more tickets from a supported input file."""
     ticket_path = Path(path)

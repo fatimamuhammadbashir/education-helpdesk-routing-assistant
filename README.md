@@ -14,7 +14,7 @@ This is the Project 5 FIP Beginner capstone. It uses only the Python standard li
 - **Human review** - a reviewer can resolve an uncertain ticket by selecting a category and recording a note.
 - **Manual override** - a reviewer can change any route, with a required reason and a complete before/after record.
 - **Audit trail** - writes privacy-safe JSONL events for processing, review, and override actions.
-- **Sample data, tests, and demo** - includes 15 clear sample tickets, 4 uncertain tickets, a text-format ticket, 158 automated tests, and a runnable demonstration.
+- **Sample data, tests, and demo** - includes 15 clear sample tickets, 4 uncertain tickets, a text-format ticket, 182 automated tests, and a runnable demonstration.
 
 ## FIP Requirements
 
@@ -28,10 +28,29 @@ This is the Project 5 FIP Beginner capstone. It uses only the Python standard li
 | Follow-up questions | `src/followups.py` builds comparison, category-specific, and generic questions. |
 | Human review | `queue` and `review` commands manage pending uncertain tickets. |
 | Sample data | `data/tickets/` contains clear, uncertain, and text-format examples. |
-| Tests | 158 tests cover parsing, scoring, routing, fallback, review, override, storage, CLI, and demo. |
+| Tests | 182 tests cover parsing, scoring, routing, fallback, review, override, storage, CLI, and demo. |
 | Demo | `python demo.py` runs the complete flow and writes `outputs/demo_transcript.md`. |
 | README | This document explains setup, design, decisions, privacy, and limitations. |
 
+## Live demo
+
+**Triage Desk:** https://fip-triage-desk.vercel.app
+
+The deployment is a static Vite build plus one Vercel Python function. Vercel functions use ephemeral `/tmp` storage, so tickets, reviews and audit events on the live site may reset when a function instance recycles. Use the local browser server for persistent data.
+
+## Browser application (Triage Desk)
+
+The React client covers routing, the human review queue, ticket evidence, review and override forms, and the audit event log.
+
+```bash
+cd frontend
+npm install
+npm run build
+cd ..
+python helpdesk.py serve-ui
+```
+
+Open `http://127.0.0.1:8000`. For frontend development, run the API in one terminal and `npm run dev` in `frontend/` (port 5176).
 ## Quick Start
 
 Requires Python 3.10 or newer. The project was verified with Python 3.15.2.
@@ -325,7 +344,7 @@ The suite covers:
 - CLI success and error paths.
 - Demo determinism and required content.
 
-Current result: **158 tests passed**.
+Current result: **182 tests passed**.
 
 ## Design Decisions
 

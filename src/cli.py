@@ -99,6 +99,27 @@ def build_parser() -> argparse.ArgumentParser:
     )
     events.add_argument("--limit", type=int, default=20, help="Number of events to show.")
 
+    serve_ui = subparsers.add_parser(
+        "serve-ui",
+        parents=[common],
+        help="Serve the Triage Desk browser app and local JSON API.",
+    )
+    serve_ui.add_argument(
+        "--host",
+        default="127.0.0.1",
+        help="Host interface for the local server (default: 127.0.0.1).",
+    )
+    serve_ui.add_argument(
+        "--port",
+        type=int,
+        default=8000,
+        help="Port for the local server (default: 8000).",
+    )
+    serve_ui.add_argument(
+        "--static-dir",
+        help="Directory containing the built frontend (default: frontend/dist).",
+    )
+
     return parser
 
 
@@ -140,6 +161,24 @@ def _dispatch(args: argparse.Namespace) -> int:
         return 0
 
     store = TicketStore(args.root) if args.root else TicketStore.from_config(config)
+
+    if args.command == "serve-ui":
+        if args.port < 1 or args.port > 65535:
+            raise AppError("Port must be between 1 and 65535.", field="port")
+        from .service import HelpdeskService
+        from .web_server import run_web_server
+
+        service = HelpdeskService(
+            config=config,
+            categories=categories,
+            store=store,
+        )
+        return run_web_server(
+            service,
+            host=args.host,
+            port=args.port,
+            static_dir=args.static_dir,
+        )
 
     if args.command == "route":
         records = process_ticket_file(

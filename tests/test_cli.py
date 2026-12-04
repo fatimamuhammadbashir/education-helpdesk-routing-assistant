@@ -5,8 +5,9 @@ import json
 import unittest
 from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
+from unittest.mock import patch
 
-from src.cli import main
+from src.cli import build_parser, main
 
 from tests.helpers import TICKETS, TempProjectCase
 
@@ -225,3 +226,26 @@ class CliTests(TempProjectCase):
         )
         self.assertEqual(code, 2)
         self.assertIn("Ticket not found", stderr)
+
+    def test_serve_ui_defaults(self) -> None:
+        args = build_parser().parse_args(["serve-ui"])
+        self.assertEqual(args.command, "serve-ui")
+        self.assertEqual(args.host, "127.0.0.1")
+        self.assertEqual(args.port, 8000)
+        self.assertIsNone(args.static_dir)
+
+    def test_serve_ui_invokes_local_server(self) -> None:
+        with patch("src.web_server.run_web_server", return_value=0) as run:
+            code, stdout, stderr = self.run_cli(
+                "serve-ui",
+                "--root",
+                self.root(),
+                "--host",
+                "127.0.0.1",
+                "--port",
+                "8123",
+            )
+        self.assertEqual(code, 0, stderr)
+        self.assertEqual(stdout, "")
+        self.assertEqual(run.call_args.kwargs["host"], "127.0.0.1")
+        self.assertEqual(run.call_args.kwargs["port"], 8123)
